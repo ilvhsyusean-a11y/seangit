@@ -1,3 +1,1 @@
-fn main() {
-    println!("Hello, Git testing!");
-}
+print("第二次測試")
